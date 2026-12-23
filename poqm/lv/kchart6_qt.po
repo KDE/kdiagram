@@ -1,9 +1,10 @@
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2024-01-27 13:00+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:26+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -48,7 +49,7 @@ msgstr "Datu atlasītājs"
 #: KChartDatasetSelector.ui:42
 msgctxt "DatasetSelector|"
 msgid "Only display a subset of the model in the chart:"
-msgstr "Diagrammā parādīt tikai šī modeļa apakškopu"
+msgstr "Diagrammā parādīt tikai modeļa apakškopu:"
 
 #: KChartDatasetSelector.ui:60 KChartDatasetSelector.ui:126
 msgctxt "DatasetSelector|"
@@ -63,17 +64,17 @@ msgstr "..."
 #: KChartDatasetSelector.ui:80
 msgctxt "DatasetSelector|"
 msgid "columns starting at column"
-msgstr "kolonnas sākas ar kolonnu"
+msgstr "kolonnas, sākot ar kolonnu"
 
 #: KChartDatasetSelector.ui:93 KChartDatasetSelector.ui:133
 msgctxt "DatasetSelector|"
 msgid "Display"
-msgstr "Displejs"
+msgstr "Rādīt"
 
 #: KChartDatasetSelector.ui:116
 msgctxt "DatasetSelector|"
 msgid "rows starting at row"
-msgstr "rindas sākas ar rindu"
+msgstr "rindas, sākot ar rindu"
 
 #: KChartLegend.cpp:43
 msgctxt "QObject|"
@@ -138,7 +139,7 @@ msgstr "Peldošs"
 #: Ternary/KChartTernaryAxis.cpp:36
 msgctxt "QObject|"
 msgid "50%"
-msgstr "50%"
+msgstr "50 %"
 
 #: Ternary/KChartTernaryAxis.cpp:131
 msgctxt "KChart::TernaryAxis|"
